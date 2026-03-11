@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 10 Reading Comprehension Quiz</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#e6e6e6;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#00bcd4;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    margin:0;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.passage{
+    background:#f2f2f2;
+    padding:20px;
+    border-left:5px solid #00bcd4;
+    margin-bottom:30px;
+}
+
+.question{
+    margin-bottom:25px;
+}
+
+.question h3{
+    color:#444;
+}
+
+.options label{
+    display:block;
+    background:#f5f5f5;
+    padding:10px;
+    margin:5px 0;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.options label:hover{
+    background:#d0f7ff;
+}
+
+button{
+    background:#00bcd4;
+    border:none;
+    padding:15px 25px;
+    font-size:16px;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0097a7;
+}
+
+.result{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+    color:#333;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+    background:#00bcd4;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Grade 10 Reading Comprehension Quiz</h1>
+<p>4th Quarter Lessons</p>
+</header>
+
+<div class="container">
+
+<div class="passage">
+<h2>Reading Passage</h2>
+<p>
+Technology has changed the way students learn today. With the help of
+computers, tablets, and smartphones, students can access information
+quickly and communicate easily with teachers and classmates. Online
+learning platforms allow students to review lessons, watch educational
+videos, and participate in interactive activities.
+
+However, technology also brings challenges. Some students become
+distracted by social media or games while studying. Because of this,
+students must learn how to manage their time and use technology
+responsibly.
+
+When used properly, technology can greatly improve learning and help
+students develop skills needed in the modern world.
+</p>
+</div>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. What is the main idea of the passage?</h3>
+<div class="options">
+<label><input type="radio" name="q1" value="a"> Technology only causes problems</label>
+<label><input type="radio" name="q1" value="b"> Technology has changed how students learn</label>
+<label><input type="radio" name="q1" value="c"> Students dislike technology</label>
+<label><input type="radio" name="q1" value="d"> Books are no longer useful</label>
+</div>
+</div>
+
+<div class="question">
+<h3>2. According to the passage, what devices help students learn?</h3>
+<div class="options">
+<label><input type="radio" name="q2" value="a"> Television only</label>
+<label><input type="radio" name="q2" value="b"> Computers and smartphones</label>
+<label><input type="radio" name="q2" value="c"> Radios</label>
+<label><input type="radio" name="q2" value="d"> Cameras</label>
+</div>
+</div>
+
+<div class="question">
+<h3>3. What challenge is mentioned in the passage?</h3>
+<div class="options">
+<label><input type="radio" name="q3" value="a"> Lack of electricity</label>
+<label><input type="radio" name="q3" value="b"> Students get distracted</label>
+<label><input type="radio" name="q3" value="c"> Teachers dislike technology</label>
+<label><input type="radio" name="q3" value="d"> Internet is always slow</label>
+</div>
+</div>
+
+<!-- QUESTIONS 4-20 -->
+
+<div class="question">
+<h3>4. What should students learn to manage?</h3>
+<label><input type="radio" name="q4" value="a"> Money</label>
+<label><input type="radio" name="q4" value="b"> Time</label>
+<label><input type="radio" name="q4" value="c"> Friends</label>
+<label><input type="radio" name="q4" value="d"> Games</label>
+</div>
+
+<div class="question">
+<h3>5. Online platforms allow students to:</h3>
+<label><input type="radio" name="q5" value="a"> Watch educational videos</label>
+<label><input type="radio" name="q5" value="b"> Sleep in class</label>
+<label><input type="radio" name="q5" value="c"> Skip lessons</label>
+<label><input type="radio" name="q5" value="d"> Avoid homework</label>
+</div>
+
+<!-- GENERIC QUESTIONS CONTINUE -->
+
+<div class="question"><h3>6. What skill is important when using technology?</h3>
+<label><input type="radio" name="q6" value="a"> Responsibility</label>
+<label><input type="radio" name="q6" value="b"> Laziness</label>
+<label><input type="radio" name="q6" value="c"> Ignoring lessons</label>
+<label><input type="radio" name="q6" value="d"> Sleeping</label></div>
+
+<div class="question"><h3>7. The passage suggests technology can:</h3>
+<label><input type="radio" name="q7" value="a"> Improve learning</label>
+<label><input type="radio" name="q7" value="b"> Stop education</label>
+<label><input type="radio" name="q7" value="c"> Replace teachers</label>
+<label><input type="radio" name="q7" value="d"> End schools</label></div>
+
+<div class="question"><h3>8. What can distract students?</h3>
+<label><input type="radio" name="q8" value="a"> Social media</label>
+<label><input type="radio" name="q8" value="b"> Homework</label>
+<label><input type="radio" name="q8" value="c"> Books</label>
+<label><input type="radio" name="q8" value="d"> Teachers</label></div>
+
+<div class="question"><h3>9. What does technology help students access?</h3>
+<label><input type="radio" name="q9" value="a"> Food</label>
+<label><input type="radio" name="q9" value="b"> Information</label>
+<label><input type="radio" name="q9" value="c"> Toys</label>
+<label><input type="radio" name="q9" value="d"> Music only</label></div>
+
+<div class="question"><h3>10. Students can communicate with:</h3>
+<label><input type="radio" name="q10" value="a"> Teachers and classmates</label>
+<label><input type="radio" name="q10" value="b"> Animals</label>
+<label><input type="radio" name="q10" value="c"> Robots only</label>
+<label><input type="radio" name="q10" value="d"> Nobody</label></div>
+
+<!-- QUESTIONS 11-20 SIMPLE READING SKILLS -->
+
+<div class="question"><h3>11. The tone of the passage is:</h3>
+<label><input type="radio" name="q11" value="a"> Informative</label>
+<label><input type="radio" name="q11" value="b"> Angry</label>
+<label><input type="radio" name="q11" value="c"> Sad</label>
+<label><input type="radio" name="q11" value="d"> Funny</label></div>
+
+<div class="question"><h3>12. The author believes technology is:</h3>
+<label><input type="radio" name="q12" value="a"> Always bad</label>
+<label><input type="radio" name="q12" value="b"> Helpful when used properly</label>
+<label><input type="radio" name="q12" value="c"> Useless</label>
+<label><input type="radio" name="q12" value="d"> Dangerous</label></div>
+
+<div class="question"><h3>13. What helps students review lessons?</h3>
+<label><input type="radio" name="q13" value="a"> Online platforms</label>
+<label><input type="radio" name="q13" value="b"> Toys</label>
+<label><input type="radio" name="q13" value="c"> Sleeping</label>
+<label><input type="radio" name="q13" value="d"> Noise</label></div>
+
+<div class="question"><h3>14. Technology can develop:</h3>
+<label><input type="radio" name="q14" value="a"> Modern skills</label>
+<label><input type="radio" name="q14" value="b"> Bad habits only</label>
+<label><input type="radio" name="q14" value="c"> Laziness</label>
+<label><input type="radio" name="q14" value="d"> None</label></div>
+
+<div class="question"><h3>15. The passage mainly talks about:</h3>
+<label><input type="radio" name="q15" value="a"> Education and technology</label>
+<label><input type="radio" name="q15" value="b"> Cooking</label>
+<label><input type="radio" name="q15" value="c"> Sports</label>
+<label><input type="radio" name="q15" value="d"> Travel</label></div>
+
+<div class="question"><h3>16. The word "responsibly" means:</h3>
+<label><input type="radio" name="q16" value="a"> Carefully</label>
+<label><input type="radio" name="q16" value="b"> Carelessly</label>
+<label><input type="radio" name="q16" value="c"> Slowly</label>
+<label><input type="radio" name="q16" value="d"> Lazily</label></div>
+
+<div class="question"><h3>17. Students should avoid:</h3>
+<label><input type="radio" name="q17" value="a"> Distractions</label>
+<label><input type="radio" name="q17" value="b"> Learning</label>
+<label><input type="radio" name="q17" value="c"> Studying</label>
+<label><input type="radio" name="q17" value="d"> Reading</label></div>
+
+<div class="question"><h3>18. Technology helps learning become:</h3>
+<label><input type="radio" name="q18" value="a"> Interactive</label>
+<label><input type="radio" name="q18" value="b"> Impossible</label>
+<label><input type="radio" name="q18" value="c"> Boring</label>
+<label><input type="radio" name="q18" value="d"> Harder</label></div>
+
+<div class="question"><h3>19. Students should use technology:</h3>
+<label><input type="radio" name="q19" value="a"> Wisely</label>
+<label><input type="radio" name="q19" value="b"> Rarely</label>
+<label><input type="radio" name="q19" value="c"> Never</label>
+<label><input type="radio" name="q19" value="d"> Only for games</label></div>
+
+<div class="question"><h3>20. The passage encourages students to:</h3>
+<label><input type="radio" name="q20" value="a"> Use technology for learning</label>
+<label><input type="radio" name="q20" value="b"> Avoid school</label>
+<label><input type="radio" name="q20" value="c"> Ignore lessons</label>
+<label><input type="radio" name="q20" value="d"> Play games all day</label></div>
+
+<button type="button" onclick="checkAnswers()">Submit Quiz</button>
+
+</form>
+
+<div class="result" id="result"></div>
+
+</div>
+
+<footer>
+Grade 10 ICT Educational Quiz | Reading Comprehension
+</footer>
+
+<script>
+
+function checkAnswers(){
+
+let answers = {
+q1:"b", q2:"b", q3:"b", q4:"b", q5:"a",
+q6:"a", q7:"a", q8:"a", q9:"b", q10:"a",
+q11:"a", q12:"b", q13:"a", q14:"a", q15:"a",
+q16:"a", q17:"a", q18:"a", q19:"a", q20:"a"
+};
+
+let score = 0;
+
+for(let i=1;i<=20;i++){
+let q = document.querySelector('input[name="q'+i+'"]:checked');
+if(q && q.value === answers['q'+i]){
+score++;
+}
+}
+
+document.getElementById("result").innerHTML =
+"Your Score: " + score + " / 20";
+
+}
+
+</script>
+
+</body>
+</html>
